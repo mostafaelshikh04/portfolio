@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mostafa Mahmoud - Data Analyst Portfolio</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: Arial, Helvetica, sans-serif; color: #1a1a1a; background: #f6f7f9; line-height: 1.55; }
+  header { background: #1f4e79; color: #fff; padding: 48px 20px 36px; text-align: center; }
+  header h1 { font-size: 30px; letter-spacing: .5px; }
+  header p.sub { font-size: 16px; margin-top: 6px; color: #cfe0f0; }
+  header p.links { margin-top: 14px; font-size: 14px; }
+  header a { color: #ffd966; text-decoration: none; margin: 0 8px; }
+  main { max-width: 1000px; margin: 32px auto; padding: 0 16px; }
+  h2 { font-size: 20px; color: #1f4e79; margin-bottom: 16px; text-transform: uppercase; letter-spacing: 1px; }
+  .card { background: #fff; border: 1px solid #e2e6ea; border-radius: 8px; margin-bottom: 24px; overflow: hidden; display: flex; flex-wrap: wrap; }
+  .card img { width: 100%; max-width: 460px; object-fit: cover; display: block; }
+  .card .body { flex: 1; min-width: 280px; padding: 20px; }
+  .card h3 { font-size: 17px; color: #1f4e79; margin-bottom: 6px; }
+  .card p.tools { font-size: 13px; color: #666; margin-bottom: 10px; }
+  .card ul { margin: 0 0 12px 18px; font-size: 14px; }
+  .card a.repo { display: inline-block; background: #1f4e79; color: #fff; font-size: 13px; padding: 7px 14px; border-radius: 5px; text-decoration: none; }
+  footer { text-align: center; color: #888; font-size: 13px; padding: 24px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Mostafa Mahmoud</h1>
+  <p class="sub">Junior Data Analyst - SQL Server, Power BI, Excel - Cairo, Egypt</p>
+  <p class="links">
+    <a href="https://github.com/mostafaelshikh04">GitHub</a> |
+    <a href="https://www.linkedin.com/in/mostafa-mahmoud-bi">LinkedIn</a> |
+    <a href="mailto:moustfamahmoud04@gmail.com">moustfamahmoud04@gmail.com</a>
+  </p>
+</header>
+<main>
+  <h2>Projects</h2>
+
+  <div class="card">
+    <img src="images/ecommerce.png" alt="E-commerce sales dashboard">
+    <div class="body">
+      <h3>E-commerce Sales Tracking Dashboard | Power BI</h3>
+      <p class="tools">Power BI - DAX - Star-schema modeling</p>
+      <ul>
+        <li>Star schema: 1 fact table + 5 dimensions, with YoY DAX measures</li>
+        <li>$105M revenue (+16.1% vs prior year), 6M units, 9,191 customers</li>
+      </ul>
+      <a class="repo" href="https://github.com/mostafaelshikh04/ecommerce-sales-tracking-dashboard">View project</a>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="images/marketing.png" alt="Marketing campaign dashboard">
+    <div class="body">
+      <h3>Marketing Campaign Performance Dashboard | Power BI</h3>
+      <p class="tools">Power BI - DAX (ROI, CPA, conversion)</p>
+      <ul>
+        <li>15.96M revenue on 541.85K spend across Google, Facebook, Instagram and LinkedIn</li>
+        <li>Found Instagram had the best channel ROI (31 vs 27 for Facebook and Google)</li>
+      </ul>
+      <a class="repo" href="https://github.com/mostafaelshikh04/marketing-campaign-performance-dashboard">View project</a>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="images/adcampaign.png" alt="Ad campaign and channel dashboard">
+    <div class="body">
+      <h3>Ad Campaign &amp; Channel Performance Dashboard | Power BI</h3>
+      <p class="tools">Power BI - DAX - Star schema (Fact_Marketing + 3 dimensions)</p>
+      <ul>
+        <li>$39.9M revenue on $526.5K spend (ROAS 75.8); 1.33M conversions from 2.70M clicks at a 49.19% conversion rate</li>
+        <li>Facebook Ads led on ROAS (97.6) and revenue ($13.9M)</li>
+      </ul>
+      <a class="repo" href="https://github.com/mostafaelshikh04/ad-campaign-channel-performance-dashboard">View project</a>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="images/bikeshare.png" alt="Bike-share SQL analysis">
+    <div class="body">
+      <h3>Bike-Share Ridership Analysis | SQL Server</h3>
+      <p class="tools">SQL Server - T-SQL (data quality, segmentation, MoM growth)</p>
+      <ul>
+        <li>15,000 rides, 25 stations, 1,000 users; zero nulls confirmed in key columns</li>
+        <li>Casual riders average 7.0 km and 34 min per trip vs 3.0 km and 14 min for Subscribers</li>
+      </ul>
+      <a class="repo" href="https://github.com/mostafaelshikh04/bike-share-ridership-analysis">View project</a>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="images/pizza.png" alt="Pizza sales Excel dashboard">
+    <div class="body">
+      <h3>Pizza Sales Dashboard | Excel</h3>
+      <p class="tools">Excel - Power Query - PivotTables</p>
+      <ul>
+        <li>$817,860 revenue from 21,350 orders and 49,574 pizzas ($38.31 avg order value)</li>
+        <li>Friday and Saturday busiest; Large pizzas drive 46% of sales</li>
+      </ul>
+      <a class="repo" href="https://github.com/mostafaelshikh04/pizza-sales-dashboard">View project</a>
+    </div>
+  </div>
+</main>
+<footer>Built with SQL Server, Power BI and Excel.</footer>
+</body>
+</html>
